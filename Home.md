@@ -10,7 +10,7 @@ Unlike a standard SUS, the SUS hosted by the NetBoot/SUS/LP server allows you to
 
 ##### [Requirements and Installation](../docs/getting_started.md)
 
-##### [Software Update Server Management](../docs/sus.md)
+##### [Software Update Server Management](../tree/master/docs/sus.md)
 
 ##### [NetBoot Server Management](../docs/netboot.md)
 
