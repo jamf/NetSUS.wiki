@@ -20,5 +20,5 @@ Unlike a standard SUS, the SUS hosted by the NetBoot/SUS/LP server allows you to
 
 ##### [Additional Settings](../tree/master/docs/settings.md)
 
-##### [Release History](../CHANGELOG.md)
+##### [Release History](../blob/master/CHANGELOG.md)
 
