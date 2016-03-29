@@ -8,17 +8,17 @@ Unlike a standard SUS, the SUS hosted by the NetBoot/SUS/LP server allows you to
 
 ## More Information
 
-##### [Requirements and Installation](../docs/getting_started.md)
+##### [Requirements and Installation](../tree/master/docs/getting_started.md)
 
 ##### [Software Update Server Management](../tree/master/docs/sus.md)
 
-##### [NetBoot Server Management](../docs/netboot.md)
+##### [NetBoot Server Management](../tree/master/docs/netboot.md)
 
-##### [LDAP Proxy Management](../docs/ldap_proxy.md)
+##### [LDAP Proxy Management](../tree/master/docs/ldap_proxy.md)
 
-##### [Account Settings](../docs/accounts.md)
+##### [Account Settings](../tree/master/docs/accounts.md)
 
-##### [Additional Settings](../docs/settings.md)
+##### [Additional Settings](../tree/master/docs/settings.md)
 
-##### [Release History](../docs/release_history.md)
+##### [Release History](../tree/master/docs/release_history.md)
 
